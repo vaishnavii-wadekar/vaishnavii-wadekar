@@ -1,16 +1,37 @@
 ## Hi there 👋
+# Hi, I'm Vaishnavi 👋
 
-<!--
-**vaishnavii-wadekar/vaishnavii-wadekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Graduate  
+💻 Java Developer | Software Testing Learner  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Java (Core, OOPs)
+- SQL
+- HTML, CSS
+- Basics of JavaScript
+- Python (Basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+
+### 📌 Library Management System
+- Developed using Java, JDBC, MySQL
+- Implemented CRUD operations and database connectivity
+
+### 📌 Excess Food Management System
+- Built using Java and SQL
+- Helps restaurants donate extra food to NGOs
+- Includes authentication and database operations
+
+### 📌 Brain Tumor Detection using CNN
+- Built using Python, TensorFlow, Keras
+- Classifies MRI images using deep learning
+
+## 📂 Other Work
+- Java Basic Programs
+- Software Testing (Test Cases & Bug Reports)
+
+## 🎯 Goal
+To start my career as a Software Developer / Tester and grow in IT industry.
+
+## 📫 Contact
+Email: vaishnavidwadekar@gmail.com
